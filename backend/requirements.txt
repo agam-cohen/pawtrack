@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
+python-dotenv>=1.0
+pywebpush>=2.0     # Web Push delivery (only used when VAPID keys are set)
+cryptography>=42   # VAPID key generation script
